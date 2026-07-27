@@ -1,0 +1,44 @@
+# @author mdadalkhan@gmail.com
+# +8801307678401 (Whatsapp)
+# Binary outputs & builds
+/bin/
+/dist/
+/out/
+*.exe
+*.exe;
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go test and coverage outputs
+*.cover
+*.coverage
+*.coverprofile
+coverage.txt
+coverage.out
+
+# Environment & local secret files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# IDE and Editor settings
+.idea/
+.vscode/
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Database / SQLite local test files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+/logs/
